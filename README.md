@@ -1,0 +1,2 @@
+# Auto-tTrick
+Auto trick
